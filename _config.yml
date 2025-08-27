@@ -1,0 +1,9 @@
+title: Hoof Care Consumer Report
+description: Independent dossiers, timelines, history, and research on hoof-care doctrines and providers, written for horse owners.
+baseurl: ""
+url: ""
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: /:categories/:title/

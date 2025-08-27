@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} | {{ site.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head><body>
+<header class="site-header"><div class="container">
+  <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+  <nav>
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <a href="{{ '/dossiers/' | relative_url }}">Dossiers</a>
+    <a href="{{ '/timeline/' | relative_url }}">Timeline</a>
+    <a href="{{ '/history/' | relative_url }}">History</a>
+    <a href="{{ '/glossary/' | relative_url }}">Glossary</a>
+    <a href="{{ '/research/' | relative_url }}">Research</a>
+    <a href="{{ '/about/' | relative_url }}">About</a>
+  </nav>
+</div></header>
+<main class="container">{{ content }}</main>
+<footer class="site-footer"><div class="container">
+  <p>&copy; {{ site.time | date: '%Y' }} Hoof Care Consumer Report — CC BY 4.0</p>
+</div></footer>
+</body></html>
